@@ -1,0 +1,6 @@
+[["LLMs", "llm", 2], ["agentic AI", "agentic|ai agents", 2], ["AI evaluation", "evaluation|evals?\\b", 2],
+ ["human-in-the-loop", "human-in-the-loop|hitl", 2], ["guardrails", "guardrail", 1], ["responsible AI", "responsible ai", 1],
+ ["0 to 1", "0 to 1", 2], ["roadmap", "roadmap", 2], ["product strategy", "product strategy", 2],
+ ["success metrics", "success metrics|kpi", 1], ["launch", "launch|rollout", 2], ["customer discovery", "customer discovery|user research", 1],
+ ["cross-functional", "cross-functional", 1], ["MCP", "\\bmcp\\b", 1], ["Python", "python", 1], ["SQL", "\\bsql\\b", 1],
+ ["computer vision", "computer vision", 1], ["platform", "platform", 1], ["pricing", "pricing", 1], ["scale", "scale", 1]]

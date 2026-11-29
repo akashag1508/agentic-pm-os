@@ -1,0 +1,175 @@
+{
+ "idea": "Meeting notes to ticket drafter for small product teams",
+ "date": "2026-11-27",
+ "mode": "Quick Kill",
+ "goal": "build",
+ "segment": "small product teams",
+ "job_story": "When a planning meeting ends, a product lead at a 5 to 30 person team wants the decisions turned into ready tickets, so they can start the sprint the same day instead of losing an evening to admin.",
+ "kill_test": [
+  {
+   "answer": "Yes",
+   "why": "Leads describe losing 2 to 4 hours a week to ticket writing.",
+   "tag": "[Synthetic source]"
+  },
+  {
+   "answer": "Yes",
+   "why": "Teams already pay freelancers or note-taker add-ons for partial coverage.",
+   "tag": "[Synthetic source]"
+  },
+  {
+   "answer": "Yes",
+   "why": "More meetings are recorded and transcribed every quarter.",
+   "tag": "[Synthetic source]"
+  },
+  {
+   "answer": "Yes",
+   "why": "Transcription plus structured output models make reliable drafts possible now.",
+   "tag": "[Prior knowledge, unverified]"
+  },
+  {
+   "answer": "Yes",
+   "why": "Ticket-ready output with acceptance criteria, not just a summary.",
+   "tag": "[Assumption]"
+  },
+  {
+   "answer": "Yes",
+   "why": "Owns a newsletter read by product leads.",
+   "tag": "[Synthetic source]"
+  },
+  {
+   "answer": "Unknown",
+   "why": "Meeting tools may add ticket export; no launch seen yet.",
+   "tag": "[Snippet]"
+  },
+  {
+   "answer": "Yes",
+   "why": "Small teams lead to agencies and mid-size product orgs.",
+   "tag": "[Est.]"
+  },
+  {
+   "answer": "Yes",
+   "why": "Writes tickets for a living and runs evals on drafts.",
+   "tag": "[Synthetic source]"
+  },
+  {
+   "answer": "Yes",
+   "why": "A concierge test with 5 teams takes 2 weeks.",
+   "tag": "[Est.]"
+  }
+ ],
+ "hard_stops": [],
+ "scores": {
+  "Pain severity": {
+   "score": 4,
+   "rationale": "Hours lost every sprint, named as a top admin pain.",
+   "tag": "[Synthetic source]"
+  },
+  "Need and demand evidence": {
+   "score": 4,
+   "rationale": "Paid workarounds exist (freelancers, add-ons).",
+   "tag": "[Synthetic source]"
+  },
+  "Usage frequency": {
+   "score": 5,
+   "rationale": "Every planning meeting, weekly or more.",
+   "tag": "[Synthetic source]"
+  },
+  "Willingness to pay": {
+   "score": 4,
+   "rationale": "Teams already pay for partial tools.",
+   "tag": "[Synthetic source]"
+  },
+  "Market size": {
+   "score": 3,
+   "rationale": "Many small teams, modest budget each.",
+   "tag": "[Est.]"
+  },
+  "Competition openness": {
+   "score": 3,
+   "rationale": "Summaries are common; ticket-ready drafts are rare.",
+   "tag": "[Synthetic source]"
+  },
+  "Moat potential": {
+   "score": 3,
+   "rationale": "Team-specific ticket style and history compound.",
+   "tag": "[Synthetic source]"
+  },
+  "Founder fit": {
+   "score": 4,
+   "rationale": "Direct ticket-writing and eval experience.",
+   "tag": "[Synthetic source]"
+  },
+  "Build ease": {
+   "score": 4,
+   "rationale": "Prototype in two build days.",
+   "tag": "[Synthetic source]"
+  },
+  "Build cost": {
+   "score": 5,
+   "rationale": "Free tiers cover the first users.",
+   "tag": "[Synthetic source]"
+  },
+  "Time to first revenue": {
+   "score": 4,
+   "rationale": "Paid pilot plausible within 3 weeks.",
+   "tag": "[Est.]"
+  },
+  "GTM ease": {
+   "score": 4,
+   "rationale": "Reachable through an owned newsletter.",
+   "tag": "[Synthetic source]"
+  },
+  "Regulatory and legal risk": {
+   "score": 5,
+   "rationale": "Low exposure if drafts stay internal.",
+   "tag": "[Synthetic source]"
+  },
+  "Platform risk": {
+   "score": 2,
+   "rationale": "Meeting platforms could ship a basic version.",
+   "tag": "[Synthetic source]"
+  },
+  "Execution risk": {
+   "score": 4,
+   "rationale": "Solo-buildable with two integrations.",
+   "tag": "[Synthetic source]"
+  }
+ },
+ "upside_ceiling": "Medium",
+ "evidence": [
+  {
+   "source": "Synthetic forum thread A",
+   "date": "2026-11",
+   "signal_type": "spend",
+   "independent": true,
+   "segment": "small product teams"
+  },
+  {
+   "source": "Synthetic freelance listing B",
+   "date": "2026-10",
+   "signal_type": "workaround",
+   "independent": true,
+   "segment": "small product teams"
+  },
+  {
+   "source": "Synthetic interview notes C",
+   "date": "2026-11",
+   "signal_type": "pain",
+   "independent": true,
+   "segment": "small product teams"
+  }
+ ],
+ "critical_question": "Is it true that small product teams will pay for ticket-ready drafts that a lead approves, rather than a free summary?",
+ "kill_condition": "Fewer than 3 of 5 pilot teams accept 70% of drafts with light edits.",
+ "strongest_case_against": "Meeting platforms could ship ticket export as a free feature, and leads may prefer to write tickets themselves for control.",
+ "next_test": {
+  "what": "Concierge pilot with 5 teams, each lead approving the output",
+  "pass_if": "3 of 5 accept 70% with light edits and 2 pay",
+  "by": "2026-12-18",
+  "cost": "about 12 hours"
+ },
+ "assumptions": [
+  "Leads will share meeting transcripts for the pilot.",
+  "Ticket style can be learned from 20 past tickets."
+ ]
+}

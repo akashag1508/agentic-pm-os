@@ -1,0 +1,155 @@
+{
+ "idea": "Quarterly board deck builder for seed startups",
+ "date": "2026-11-27",
+ "mode": "Quick Kill",
+ "goal": "build",
+ "segment": "seed stage founders",
+ "job_story": "When a quarter closes, a seed founder wants the board deck assembled from their metrics, so they can spend the prep day on the narrative.",
+ "kill_test": [
+  {
+   "answer": "Yes",
+   "why": "Founders call board prep a lost day each quarter.",
+   "tag": "[Synthetic source]"
+  },
+  {
+   "answer": "Unknown",
+   "why": "Some pay assistants or fractional finance help.",
+   "tag": "[Snippet]"
+  },
+  {
+   "answer": "Yes",
+   "why": "More seed rounds now come with formal boards.",
+   "tag": "[Est.]"
+  },
+  {
+   "answer": "Yes",
+   "why": "Metric connectors and slide generation are mature.",
+   "tag": "[Prior knowledge, unverified]"
+  },
+  {
+   "answer": "Unknown",
+   "why": "Speed matters; quality bar is unclear.",
+   "tag": "[Assumption]"
+  },
+  {
+   "answer": "Unknown",
+   "why": "Some founder network access.",
+   "tag": "[Assumption]"
+  },
+  {
+   "answer": "Unknown",
+   "why": "Deck tools may add board templates.",
+   "tag": "[Snippet]"
+  },
+  {
+   "answer": "Yes",
+   "why": "Path to finance reporting for small companies.",
+   "tag": "[Est.]"
+  },
+  {
+   "answer": "Unknown",
+   "why": "Moderate fit.",
+   "tag": "[Assumption]"
+  },
+  {
+   "answer": "Yes",
+   "why": "Concierge test with 3 founders.",
+   "tag": "[Est.]"
+  }
+ ],
+ "hard_stops": [],
+ "scores": {
+  "Pain severity": {
+   "score": 3,
+   "rationale": "Painful but quarterly.",
+   "tag": "[Synthetic source]"
+  },
+  "Need and demand evidence": {
+   "score": 3,
+   "rationale": "Some paid help, thin evidence.",
+   "tag": "[Synthetic source]"
+  },
+  "Usage frequency": {
+   "score": 2,
+   "rationale": "Four times a year.",
+   "tag": "[Synthetic source]"
+  },
+  "Willingness to pay": {
+   "score": 4,
+   "rationale": "Founders pay for time back.",
+   "tag": "[Synthetic source]"
+  },
+  "Market size": {
+   "score": 3,
+   "rationale": "Many seed companies, small budgets.",
+   "tag": "[Synthetic source]"
+  },
+  "Competition openness": {
+   "score": 3,
+   "rationale": "A few templates exist.",
+   "tag": "[Synthetic source]"
+  },
+  "Moat potential": {
+   "score": 2,
+   "rationale": "Little lock-in.",
+   "tag": "[Synthetic source]"
+  },
+  "Founder fit": {
+   "score": 3,
+   "rationale": "Some relevant experience.",
+   "tag": "[Synthetic source]"
+  },
+  "Build ease": {
+   "score": 4,
+   "rationale": "Prototype in a few days.",
+   "tag": "[Synthetic source]"
+  },
+  "Build cost": {
+   "score": 4,
+   "rationale": "Low cost.",
+   "tag": "[Synthetic source]"
+  },
+  "Time to first revenue": {
+   "score": 3,
+   "rationale": "Quarterly cadence slows the first sale.",
+   "tag": "[Synthetic source]"
+  },
+  "GTM ease": {
+   "score": 3,
+   "rationale": "Warm intros only.",
+   "tag": "[Synthetic source]"
+  },
+  "Regulatory and legal risk": {
+   "score": 5,
+   "rationale": "Low exposure.",
+   "tag": "[Synthetic source]"
+  },
+  "Platform risk": {
+   "score": 3,
+   "rationale": "Deck tools could add templates.",
+   "tag": "[Synthetic source]"
+  },
+  "Execution risk": {
+   "score": 4,
+   "rationale": "Solo-buildable.",
+   "tag": "[Synthetic source]"
+  }
+ },
+ "upside_ceiling": "Medium",
+ "evidence": [
+  {
+   "source": "Synthetic founder survey E",
+   "date": "2026-10",
+   "signal_type": "pain",
+   "independent": true,
+   "segment": "seed stage founders"
+  }
+ ],
+ "kill_condition": "Founders will not share metrics access for a pilot.",
+ "next_test": {
+  "what": "Build 3 decks by hand for founders",
+  "pass_if": "2 of 3 pay for the next quarter",
+  "by": "2027-01-31"
+ },
+ "revisit_trigger": "Two founders ask for it unprompted, or a metrics partner offers distribution."
+}

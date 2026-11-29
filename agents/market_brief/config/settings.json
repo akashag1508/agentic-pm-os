@@ -1,0 +1,13 @@
+{
+  "budgets": {
+    "mon": {"max_fetches": 80, "max_enrichments": 30, "max_searches": 14},
+    "wed": {"max_fetches": 50, "max_enrichments": 20, "max_searches": 10},
+    "max_llm_spend_usd": 0.6
+  },
+  "models": {"fast": "claude-haiku-5-5", "writer": "claude-sonnet-5-5"},
+  "section_limits": {
+    "mon": {"industry": [5, 8], "regulation": [2, 4], "ai": [5, 7], "physical_ai": [1, 3], "agents": [3, 5], "pm_craft": [2, 3], "vc_research": [4, 6], "ideas": [3, 5]},
+    "wed": {"industry": [3, 5], "regulation": [2, 4], "ai": [3, 5], "physical_ai": [1, 3], "agents": [3, 5], "pm_craft": [2, 3], "vc_research": [4, 6], "ideas": [3, 5]}
+  },
+  "dedupe_title_similarity": 0.85
+}

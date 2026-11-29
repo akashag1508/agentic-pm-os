@@ -1,0 +1,16 @@
+{
+  "name": "agentic-pm-os",
+  "owner": {
+    "name": "Akash Agrawal"
+  },
+  "plugins": [
+    {
+      "name": "agentic-pm-os",
+      "source": "./",
+      "description": "Eight product management skills, subagents and commands, with human review on every output."
+    }
+  ],
+  "metadata": {
+    "description": "Agentic PM OS: product management skills, agents, subagents and commands with human review on every output."
+  }
+}

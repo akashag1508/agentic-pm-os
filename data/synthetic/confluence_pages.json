@@ -1,0 +1,12 @@
+[
+  {
+    "id": "PAGE-1",
+    "title": "Bulk assignment design notes",
+    "body": "Support leads move tickets in batches during shift handovers. Closed tickets must be skipped."
+  },
+  {
+    "id": "PAGE-2",
+    "title": "Duplicate ticket research summary",
+    "body": "Follow up emails that open a new ticket are the main source of duplicates."
+  }
+]

@@ -1,0 +1,79 @@
+[
+  {
+    "key": "DEMO-101",
+    "summary": "Bulk assign tickets to a team",
+    "type": "Epic",
+    "component": "Inbox",
+    "segments": [
+      "Pro",
+      "Business"
+    ],
+    "labels": [
+      "handover"
+    ],
+    "status": "In Progress",
+    "due": "2026-12-01",
+    "updated": "2026-11-20",
+    "fix_version": "Release R1",
+    "comments": [
+      "Design review done. Limit of 200 tickets per action agreed."
+    ]
+  },
+  {
+    "key": "DEMO-102",
+    "summary": "Flag likely duplicate tickets",
+    "type": "Story",
+    "component": "Inbox",
+    "segments": [
+      "Pro"
+    ],
+    "labels": [
+      "duplicates"
+    ],
+    "status": "Blocked",
+    "due": "2026-11-15",
+    "updated": "2026-11-02",
+    "fix_version": "Release R1",
+    "comments": [
+      "Blocked: waiting on the labelled sample from the support operations team."
+    ]
+  },
+  {
+    "key": "DEMO-103",
+    "summary": "Saved replies search",
+    "type": "Story",
+    "component": "Composer",
+    "segments": [
+      "Free",
+      "Pro",
+      "Business"
+    ],
+    "labels": [
+      "search"
+    ],
+    "status": "Done",
+    "due": "2026-10-20",
+    "updated": "2026-10-21",
+    "fix_version": "Release R0",
+    "comments": [
+      "Shipped to all plans on 21 Oct."
+    ]
+  },
+  {
+    "key": "DEMO-104",
+    "summary": "Replace free text resolution reason with a dropdown",
+    "type": "Story",
+    "component": "Ticket Detail",
+    "segments": [
+      "Business"
+    ],
+    "labels": [
+      "reporting"
+    ],
+    "status": "To Do",
+    "due": "2027-02-15",
+    "updated": "2026-11-18",
+    "fix_version": "Release R2",
+    "comments": []
+  }
+]

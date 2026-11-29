@@ -1,0 +1,34 @@
+{
+  "name": "Sample Candidate",
+  "file_name": "Sample_Candidate_Senior_AI_PM",
+  "headline": "Senior Product Manager, AI  •  AI/ML Platforms, LLMs and Agentic AI",
+  "contact": ["[email]", "[phone]", "LinkedIn", "GitHub"],
+  "summary": "Senior Product Manager with [N]+ years building AI/ML and platform products. Launched a 0 to 1 AI product with human-in-the-loop review and improved model precision to [X]% on the agreed evaluation set. Previously took a B2B platform from 0 to 1 across [N] markets.",
+  "key_achievements": [
+    ["AI/ML Products", [
+      "Launched a 0 to 1 AI product with human-in-the-loop review, now used by [N] customers.",
+      "Improved model precision to [X]% and recall to [Y]% across [N] use cases with an eval-first roadmap."
+    ]],
+    ["Platforms and Scale", [
+      "Grew platform usage to [N] teams with self-serve onboarding.",
+      "Cut ticket drafting time by [X]% with a writing agent and a style check."
+    ]]
+  ],
+  "skills": [
+    ["Product", "Product Strategy, Roadmaps, 0 to 1, Customer Discovery, Business Cases, Success Metrics, Pricing, GTM"],
+    ["AI and Data", "LLMs, Agentic AI, AI Evaluation, Human-in-the-Loop, Guardrails, Responsible AI, Computer Vision"],
+    ["Tools", "SQL, Python, MCP, Jira, Confluence, Figma"]
+  ],
+  "jobs": [
+    {"company": "[Current Company]", "dates": "[Mon YYYY] to Present", "title": "Senior Product Manager, AI", "place": "[Location]",
+     "context": "[What the company does, public scale only.]",
+     "bullets": ["Launched [product], a 0 to 1 AI product that [does what] for [which users].",
+                 "Built an agentic PM operating system with human review on every output."]}
+  ],
+  "projects": [
+    {"title": "Agentic PM Operating System", "description": "Claude skills, agents, MCP connectors and evals for recurring product work.",
+     "bullets": ["Cut ticket and PRD drafting time with writer agents that lint every draft before review."]}
+  ],
+  "education": [{"school": "[School]", "dates": "[YYYY] to [YYYY]", "detail": "[Degree]"}],
+  "certifications": "[Certification one]; [Certification two]"
+}

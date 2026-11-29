@@ -1,0 +1,10 @@
+[
+  {"id": "industry_news", "name": "Industry News (synthetic)", "domain": "industry", "kind": "newsletter", "cadence": "core", "parser": "rss", "feed": "fixture:industry_news", "enabled": true},
+  {"id": "trade_weekly", "name": "Trade Weekly (synthetic)", "domain": "industry", "kind": "newsletter", "cadence": "core", "parser": "rss", "feed": "fixture:trade_weekly", "enabled": true},
+  {"id": "competitor_a_newsroom", "name": "Competitor A newsroom (synthetic)", "domain": "industry", "kind": "vendor", "cadence": "core", "parser": "rss", "feed": "fixture:competitor_a_newsroom", "enabled": true},
+  {"id": "ai_news", "name": "AI News Daily (synthetic)", "domain": "ai", "kind": "newsletter", "cadence": "core", "parser": "rss", "feed": "fixture:ai_news", "enabled": true},
+  {"id": "pm_blog", "name": "PM Craft Blog (synthetic)", "domain": "pm", "kind": "blog", "cadence": "monday_rotation", "parser": "rss", "feed": "fixture:pm_blog", "enabled": true},
+  {"id": "vc_rotation_mon", "name": "Firm One perspectives (synthetic)", "domain": "vc", "kind": "blog", "cadence": "monday_rotation", "parser": "rss", "feed": "fixture:vc_rotation_mon", "enabled": true},
+  {"id": "broken_source", "name": "Region 3 Trade Journal (synthetic, missing on purpose)", "domain": "industry", "kind": "newsletter", "cadence": "core", "parser": "rss", "feed": "fixture:does_not_exist", "enabled": true},
+  {"id": "vc_rotation_wed", "name": "Firm Two research (synthetic)", "domain": "vc", "kind": "blog", "cadence": "wednesday_rotation", "parser": "rss", "feed": "fixture:vc_rotation_wed", "enabled": true}
+]

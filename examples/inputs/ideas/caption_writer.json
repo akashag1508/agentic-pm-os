@@ -1,0 +1,156 @@
+{
+ "idea": "AI caption writer for social posts",
+ "date": "2026-11-27",
+ "mode": "Quick Kill",
+ "goal": "build",
+ "segment": "solo creators",
+ "job_story": "When a creator finishes a post, they want a caption in their voice, so they can publish without writer's block.",
+ "kill_test": [
+  {
+   "answer": "Yes",
+   "why": "Creators mention caption fatigue often.",
+   "tag": "[Synthetic source]"
+  },
+  {
+   "answer": "Unknown",
+   "why": "Most use free tools.",
+   "tag": "[Snippet]"
+  },
+  {
+   "answer": "Yes",
+   "why": "Posting volume keeps rising.",
+   "tag": "[Prior knowledge, unverified]"
+  },
+  {
+   "answer": "Yes",
+   "why": "Language models write passable captions.",
+   "tag": "[Prior knowledge, unverified]"
+  },
+  {
+   "answer": "No",
+   "why": "Free built-in caption features are close to good enough.",
+   "tag": "[Synthetic source]"
+  },
+  {
+   "answer": "No",
+   "why": "No owned channel into this segment.",
+   "tag": "[Assumption]"
+  },
+  {
+   "answer": "No",
+   "why": "Social platforms already ship caption suggestions.",
+   "tag": "[Synthetic source]"
+  },
+  {
+   "answer": "Unknown",
+   "why": "Unclear expansion path.",
+   "tag": "[Assumption]"
+  },
+  {
+   "answer": "No",
+   "why": "No edge in creator tools.",
+   "tag": "[Assumption]"
+  },
+  {
+   "answer": "Yes",
+   "why": "A landing page test is cheap.",
+   "tag": "[Est.]"
+  }
+ ],
+ "hard_stops": [
+  "A platform player could add this as a checkbox feature in 6 months (caption suggestions already exist)."
+ ],
+ "scores": {
+  "Pain severity": {
+   "score": 3,
+   "rationale": "Mild, recurring annoyance.",
+   "tag": "[Synthetic source]"
+  },
+  "Need and demand evidence": {
+   "score": 2,
+   "rationale": "Free tools absorb most demand.",
+   "tag": "[Synthetic source]"
+  },
+  "Usage frequency": {
+   "score": 5,
+   "rationale": "Daily for active creators.",
+   "tag": "[Synthetic source]"
+  },
+  "Willingness to pay": {
+   "score": 1,
+   "rationale": "Expects it free.",
+   "tag": "[Synthetic source]"
+  },
+  "Market size": {
+   "score": 4,
+   "rationale": "Large creator population.",
+   "tag": "[Synthetic source]"
+  },
+  "Competition openness": {
+   "score": 1,
+   "rationale": "Crowded with free options.",
+   "tag": "[Synthetic source]"
+  },
+  "Moat potential": {
+   "score": 1,
+   "rationale": "No data or network advantage.",
+   "tag": "[Synthetic source]"
+  },
+  "Founder fit": {
+   "score": 2,
+   "rationale": "No edge in this segment.",
+   "tag": "[Synthetic source]"
+  },
+  "Build ease": {
+   "score": 5,
+   "rationale": "Weekend build.",
+   "tag": "[Synthetic source]"
+  },
+  "Build cost": {
+   "score": 5,
+   "rationale": "Near zero cost.",
+   "tag": "[Synthetic source]"
+  },
+  "Time to first revenue": {
+   "score": 3,
+   "rationale": "Slow to convert free users.",
+   "tag": "[Synthetic source]"
+  },
+  "GTM ease": {
+   "score": 2,
+   "rationale": "Cold outreach only.",
+   "tag": "[Synthetic source]"
+  },
+  "Regulatory and legal risk": {
+   "score": 5,
+   "rationale": "Low legal exposure.",
+   "tag": "[Synthetic source]"
+  },
+  "Platform risk": {
+   "score": 1,
+   "rationale": "Platforms ship it natively.",
+   "tag": "[Synthetic source]"
+  },
+  "Execution risk": {
+   "score": 4,
+   "rationale": "Simple to run solo.",
+   "tag": "[Synthetic source]"
+  }
+ },
+ "upside_ceiling": "Low",
+ "evidence": [
+  {
+   "source": "Synthetic app review D",
+   "date": "2026-11",
+   "signal_type": "pain",
+   "independent": true,
+   "segment": "solo creators"
+  }
+ ],
+ "kill_condition": "Platforms keep shipping free caption suggestions.",
+ "next_test": {
+  "what": "None; record and move on",
+  "pass_if": "n/a",
+  "by": "2026-11-27"
+ }
+}

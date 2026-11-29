@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>Synthetic feed</title>
+<item>
+<title>Competitor A adds AI reply assistant for support agents</title><link>https://example.org/news/competitor-a-assistant</link>
+<pubDate>Mon, 23 Nov 2026 07:00:00 +0530</pubDate>
+<description>Competitor A launched an AI reply assistant for support agents. Same story as another outlet, so it must be deduped.</description></item>
+<item>
+<title>Support ticket volumes rise for the third straight month</title><link>https://example.org/news/ticket-volumes</link>
+<pubDate>Sat, 21 Nov 2026 08:00:00 +0530</pubDate>
+<description>Support ticket volumes rose 4 percent month on month, the third straight monthly rise. Teams expect hiring to tighten in the first quarter.</description></item>
+</channel></rss>

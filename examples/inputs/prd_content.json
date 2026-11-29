@@ -1,0 +1,26 @@
+{
+  "title": "Duplicate Ticket Detection for the Help Desk Inbox",
+  "version": "1.0",
+  "originating_ask": "Customer support operations brief, 10/02/2026 (synthetic)",
+  "customer": "Customer B (Pro plan)",
+  "geography": "Region 1",
+  "problem_evidence": "A synthetic sample of 500 tickets shows that repeat emails about the same issue make up most duplicate work.",
+  "background": "Support agents at Customer B answer the same requester twice when a follow up email opens a new ticket. The customer asked for a fix before its next planning cycle.",
+  "goals": ["Flag likely duplicates with the precision the customer sets on an agreed labelled set", "Keep the share of missed duplicates at or below the current baseline"],
+  "business_impact": "Fewer duplicate tickets means agents spend time on new issues and requesters get one consistent answer.",
+  "requirements": [
+    {"requirement": "Flag a new ticket as a likely duplicate when it matches an open ticket from the same requester within 24 hours", "acceptance_criteria": ["Precision on the labelled set meets the target set from the data run", "Note: threshold comes from the labelled set run"], "milestone": "M0"},
+    {"requirement": "Show a link to the matching open ticket on the ticket detail screen", "acceptance_criteria": ["The link appears on every ticket flagged as a likely duplicate"], "milestone": "M1"}
+  ],
+  "configurations": "N/A, no configuration",
+  "permissions": "N/A, no change to user access",
+  "in_scope": [["Plan", "Pro plan"]],
+  "out_of_scope": [["Geography", "Region 2 to Region 6"]],
+  "legal_privacy": "N/A",
+  "known_risks": ["The labelled set has few tickets written in languages other than English. Mitigation: add those tickets before the eval run."],
+  "success_criteria": ["Customer confirms the precision target is met on the agreed labelled set"],
+  "key_metrics": ["**Duplicate flag precision (Customer B):** baseline from the labelled set run, target set by the customer"],
+  "change_management": "N/A, initial PRD",
+  "open_questions": [{"question": "Which labelled set version does the customer want as the baseline? Please confirm.", "answer": "", "status": "Open", "open_with": "Customer"}],
+  "appendix": ["PM Note: the duplicate definition follows the customer brief."]
+}

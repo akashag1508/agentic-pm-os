@@ -1,0 +1,7 @@
+Sample Candidate
+Product Manager
+Results-driven and passionate product manager.
+Worked on AI features with the data science team.
+Responsible for writing PRDs and Jira tickets.
+Helped launch a dashboard used by operations.
+Skills: Jira, SQL, roadmap

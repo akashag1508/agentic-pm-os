@@ -1,0 +1,17 @@
+{
+  "name": "agentic-pm-os",
+  "version": "0.2.0",
+  "description": "Agentic PM operating system: Claude skills for idea discovery, market briefs, tickets, PRDs, decks, resumes, writing and data standards.",
+  "author": {
+    "name": "Akash Agrawal"
+  },
+  "license": "MIT",
+  "keywords": [
+    "product-management",
+    "ai-agents",
+    "human-in-the-loop",
+    "llm-evals"
+  ],
+  "commands": "./claude/commands/",
+  "agents": "./claude/agents/"
+}

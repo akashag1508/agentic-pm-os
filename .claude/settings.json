@@ -1,0 +1,17 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python \"$CLAUDE_PROJECT_DIR/.claude/hooks/sync.py\"",
+            "async": true,
+            "timeout": 300,
+            "statusMessage": "Syncing to GitHub"
+          }
+        ]
+      }
+    ]
+  }
+}

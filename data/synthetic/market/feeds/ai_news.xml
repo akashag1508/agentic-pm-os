@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>Synthetic feed</title>
+<item>
+<title>Lab One releases a smaller vision language model for on-device use</title><link>https://example.com/ai/lab-one-small</link>
+<pubDate>Sun, 22 Nov 2026 10:00:00 +0530</pubDate>
+<description>Lab One released a 3 billion parameter vision language model that runs on laptops and phones in real time. The model card reports gains on document question answering.</description></item>
+<item>
+<title>Lab Two cuts API prices for its fastest model</title><link>https://example.com/ai/lab-two-pricing</link>
+<pubDate>Fri, 20 Nov 2026 21:00:00 +0530</pubDate>
+<description>Lab Two cut prices for its fastest model by 50 percent. Batch requests get a further discount.</description></item>
+<item>
+<title>Open source agent framework adds evaluation harness</title><link>https://example.com/ai/agent-evals</link>
+<description>An open source agent framework added a built in evaluation harness with trace replay and regression tests for tool calls.</description></item>
+</channel></rss>

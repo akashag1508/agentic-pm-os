@@ -1,0 +1,25 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Setup
+        run: make setup
+      - name: Demo
+        run: make demo
+      - name: Tests
+        run: make test
+      - name: Writing standard on README and docs
+        run: .venv/bin/python -m agents.writing_linter README.md CLAUDE.md docs/*.md
+      - name: Credential and link scan
+        run: .venv/bin/python evals/sanitization_scan.py

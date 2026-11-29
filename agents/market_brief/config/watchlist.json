@@ -1,0 +1,7 @@
+{
+  "companies": ["Competitor A", "Competitor B", "Competitor C"],
+  "regulation": ["regulator", "mandate", "rule", "standard", "disclosure"],
+  "physical_ai": ["on-device", "vision language", "robot", "humanoid"],
+  "agents": ["agent", "eval", "tool call", "assistant"],
+  "market": ["ticket", "complaints", "volumes", "pricing", "price"]
+}

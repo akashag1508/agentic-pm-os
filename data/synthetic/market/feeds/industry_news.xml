@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>Synthetic feed</title>
+<item>
+<title>Competitor A adds an AI reply assistant for support agents</title><link>https://example.com/industry/a-assistant?utm_source=feed</link>
+<pubDate>Mon, 23 Nov 2026 06:10:00 +0530</pubDate>
+<description>Competitor A launched an AI reply assistant that drafts answers to customer tickets from past resolutions. The company says pilots cut handling time by 30 percent across 12 support teams.</description></item>
+<item>
+<title>Regulator proposes AI disclosure rule for customer service chatbots</title><link>https://example.com/industry/disclosure-rule</link>
+<pubDate>Fri, 20 Nov 2026 14:00:00 +0530</pubDate>
+<description>A national consumer regulator proposed a rule that would require chatbots to disclose that they are automated from 2029. Comments are open for 90 days.</description></item>
+<item>
+<title>Consumer group reports rise in complaints about slow support</title><link>https://example.com/industry/complaints</link>
+<pubDate>Thu, 19 Nov 2026 11:30:00 +0530</pubDate>
+<description>A consumer group counted 41 thousand complaints about slow customer support in the last year, up from 28 thousand the year before. Clear escalation paths featured in most well rated companies.</description></item>
+<item>
+<title>Competitor B raises a growth round to expand in two regions</title><link>https://example.com/industry/b-round</link>
+<pubDate>Wed, 18 Nov 2026 16:00:00 +0530</pubDate>
+<description>Competitor B raised 60 million in a growth round to expand sales in Region 2 and Region 3. The company plans to double its field team.</description></item>
+<item>
+<title>Old story about help desk pricing changes</title><link>https://example.com/industry/old-story</link>
+<pubDate>Mon, 02 Nov 2026 09:00:00 +0530</pubDate>
+<description>This item is outside the window and must be dropped.</description></item>
+<item>
+<title>Undated opinion piece on chat transcript privacy</title><link>https://example.com/industry/undated</link>
+<description>This item has no machine readable date anywhere and must be dropped.</description></item>
+</channel></rss>
