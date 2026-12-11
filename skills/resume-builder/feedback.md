@@ -6,3 +6,4 @@ Status: open (logged, not applied yet), applied (changed and tested), declined (
 
 | Date | Feedback (user's words) | Status | Change made | Files |
 |---|---|---|---|---|
+| 11 Dec 2026 | "These are the updated skills. Publish this across ... and sync" | applied | Folded the latest rule set into this skill, generic and sanitized | skills/resume-builder/ |

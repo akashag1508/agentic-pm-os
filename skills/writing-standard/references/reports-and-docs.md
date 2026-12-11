@@ -1,5 +1,20 @@
 # Reports and documents
 
+## Any report with numbers (leadership, customer, internal)
+
+Tell the story first; numbers support it.
+
+1. Where we stand against goals and milestones.
+2. What went wrong, and why. Answer the obvious "why" questions before they are asked.
+3. What is planned to fix it, with owner.
+4. The supporting numbers.
+
+- Every count carries its base (devices, users, reviews, period). Add a per 100 or per 1,000 view when raw figures are hard to picture.
+- State assumptions and missing data at the top.
+- Shorten by cutting repetition and side detail. Each item still reads as problem, action, result for someone new to it.
+- A report meant to be read in one sitting aims for 2 to 3 pages unless the user says otherwise.
+- In internal drafts, mark every pending or unconfirmed item visibly (red tag) for a final pass.
+
 ## Model performance report
 
 Audience is usually leadership or customer-facing teams. Translate precision and recall into business impact.
