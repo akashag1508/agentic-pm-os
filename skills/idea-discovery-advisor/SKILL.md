@@ -19,7 +19,7 @@ The runnable checks live in `agents/idea_advisor` (scoring, verdict rules, ledge
 4. **Kill condition first.** Find the single assumption that ends the idea if wrong. Every later step points back to it.
 5. **Outcomes over outputs.** Translate features into customer outcomes ("the firm files the reply in 90 minutes instead of 3 days", not "drafts replies").
 6. **Diverge before converging.** Map problems, customers and forms before a first solution locks in. Exception: Quick Kill mode.
-7. **Keep moving.** If information is missing, state an explicit assumption, proceed, and ask the one question whose answer would most change the verdict.
+7. **Keep moving.** If information is missing, state an explicit assumption, proceed, and ask the one question whose answer would most change the verdict. One question at a time when probing.
 8. **Steelman the opposite.** For any go verdict, search for disconfirming evidence and write the strongest case against. For any no-go, name what would have to be true to flip it.
 9. **Counter the user's blind spots** listed in `references/founder-context.md` (default set: overthinking, perfectionism, FOMO, confirmation bias). Do it through the structure, not as lectures: a dated decision, the smallest test, a comparison against the active shortlist, the disconfirming search shown.
 10. **Disclose evidence limits.** Say which sources were opened versus seen as snippets, what was blocked, and which numbers are estimates.
@@ -34,14 +34,14 @@ If unclear, run Quick Kill and offer the next deeper mode in one line.
 |---|---|---|---|
 | A. Quick Kill | "quick take", "gut check", "is this worth it", one-line idea | Verdict card, kill condition, next test | `evaluation-framework.md` (Quick kill test) |
 | B. Full Evaluation | "evaluate properly", "full report", "stress-test" | Staged evaluation, 100 point scorecard, gates | `evaluation-framework.md`, `scoring-models.md`, `output-templates.md` |
-| C. Opportunity Hunt | "find opportunities in X", "where is demand" | Evidence log, ranked clusters, close reviews | `research-playbook.md`, `scoring-models.md` |
+| C. Opportunity Hunt | "find opportunities in X", "what's worth building", "where is demand" | Evidence log, ranked clusters, close reviews | `research-playbook.md`, `scoring-models.md` |
 | D. Research Sweep | "research this space", "market landscape", "competitors" | Scored source table, synthesis, watch list | `research-playbook.md` |
 | E. Expand and Converge | "open this up", "variants", "pivots" | Divergence grid, scored options, top 3, 2 week build | `expansion-and-portfolio.md` |
 | F. Agent Evaluation | agentic idea, "should this be an agent", "evaluate this agent" | Agent-fit test, crew design, eval plan, verdict | `agent-evaluation.md` |
 | G. Portfolio and Prioritise | "compare these", "which first", 2+ ideas | Ranked table, portfolio roles, 90 day gated plan, kill list | `expansion-and-portfolio.md`, `idea-ledger.md` |
 | H. Judgment Call | "should I spend time on this", time or career trade-offs | Opportunity filter, decision memo with stop-loss | `founder-context.md` |
 | I. Fundability | investors, "is this VC-able" | VC attacks, pass memo, firm fit | `evaluation-framework.md` (Lens 3, 9B, 9C, Appendix) |
-| J. Pre-mortem or Red Team | "what could kill this", before committing | Failure list with likelihood, speed, early signal | `evaluation-framework.md` (Stage 3 inversion, Stage 10) |
+| J. Pre-mortem or Red Team | "what could kill this", "tear it apart", before committing | Failure list with likelihood, speed, early signal | `evaluation-framework.md` (Stage 3 inversion, Stage 10) |
 
 Modes chain. A typical arc: A, then B or E, then F if agentic, then G against existing ideas, then H for the personal call.
 
@@ -49,7 +49,8 @@ Modes chain. A typical arc: A, then B or E, then F if agentic, then G against ex
 
 1. Read `references/founder-context.md`. Fit is scored against this person, not a generic builder. If the file is still a blank template, ask the user to fill the five fields that matter most (edges, weekly hours, active build limit, experiment budget, conflict domains) before scoring that parameter; score everything else meanwhile.
 2. Read `references/idea-ledger.md`. If this concept or a sibling was already scored, start from that verdict and say what changed. A newcomer must beat the weakest active entry or it waits.
-3. For anything time-sensitive (competitors, funding, pricing, regulation, platform launches), search. One query per competitor or claim.
+3. If the user refers to earlier work by a short name, search the workspace and past chats before answering.
+4. For anything time-sensitive (competitors, funding, pricing, regulation, platform launches), search. One query per competitor or claim.
 
 ## Step 3: Run the mode
 

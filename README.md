@@ -36,6 +36,7 @@ Full diagram and run flow: [docs/architecture.md](docs/architecture.md).
 | resume-builder | `agents.resume_builder` | Word resume from JSON, style lint, keyword score |
 | writing-standard | `agents.writing_linter` | Flags dashes, AI phrasing, negative openings, repeats, checkboxes |
 | data-modeling-standard | `agents.model_check` | Workbook error scan, snapshot and diff, buried constants |
+| customer-discovery | skill plus `scripts/evidence_count.py` | Interviews, surveys and calls to graded problems, jobs to be done and platform opportunities |
 | idea-discovery-advisor | `agents.idea_advisor` | Idea Discovery Advisor: kill test, 100 point scorecard, verdict rules, ledger comparison; plus 3 subagents and 6 slash commands in Claude Code |
 | deck-builder | (skill only) | Logic first slide building in Claude |
 

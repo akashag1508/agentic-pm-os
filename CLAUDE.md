@@ -9,6 +9,7 @@ Every agent, skill, subagent and command in this repo follows one loop: take inp
 | idea, kill test, evaluate, what to build, opportunity, sweep, judge | `skills/idea-discovery-advisor` | `python -m pmos idea new / eval / approve` |
 | market brief, competitor digest | `skills/market-intelligence` | `python -m pmos run market_brief` |
 | Jira ticket, epic, story | `skills/jira-tickets` | `python -m pmos run jira_writer` |
+| customer discovery, interviews, survey, voice of customer, feedback themes, win/loss, problem statements | `skills/customer-discovery` | skill plus `scripts/evidence_count.py` |
 | PRD, requirements | `skills/prd-writer` | `python -m pmos run prd_writer` |
 | resume | `skills/resume-builder` | `python -m pmos run resume_builder` |
 | deck, slides | `skills/deck-builder` | skill only |
