@@ -4,7 +4,7 @@
 
 What it does, in order:
 1. Nothing changed and nothing unpushed: exit quietly.
-2. Public repo gate (only when evals/sanitization_scan.py exists): the private term list must be
+2. Public repo gate (fails closed if the public repo has no evals/sanitization_scan.py): the private term list must be
    present, the sanitization scan must show 0 blocked hits, and the tests must pass. Any failure
    keeps the change local and says why. Nothing private or broken reaches GitHub.
 3. Commit everything (git add -A respects .gitignore), pull with rebase, push.
@@ -44,6 +44,9 @@ def python_exe():
 def public_gate():
     """Return None when it is safe to publish, else the reason it is not."""
     if not (ROOT / "evals" / "sanitization_scan.py").exists():
+        url = subprocess.run(["git", "remote", "get-url", "origin"], cwd=ROOT, capture_output=True, text=True).stdout
+        if "agentic-pm-os" in url.lower() or "agentic-pm-os" in ROOT.name.lower():
+            return "public repo but evals/sanitization_scan.py is missing, so nothing can be checked before publishing"
         return None
     if not (ROOT / ".sanitize-terms").exists():
         return "private term list (.sanitize-terms) is missing on this machine, so the privacy scan cannot run"
