@@ -7,7 +7,9 @@ What it does, in order:
 2. Public repo gate (fails closed if the public repo has no evals/sanitization_scan.py): the private term list must be
    present, the sanitization scan must show 0 blocked hits, and the tests must pass. Any failure
    keeps the change local and says why. Nothing private or broken reaches GitHub.
-3. Commit everything (git add -A respects .gitignore), pull with rebase, push.
+   The gate also runs when there are only unpushed commits.
+3. Commit everything (git add -A respects .gitignore). Pull with rebase and autostash only when
+   GitHub has new commits, then push.
 
 The same file lives in every repo. Prints one JSON line with a systemMessage so the result shows in Claude.
 """
@@ -78,21 +80,25 @@ def main():
         ahead = git("rev-list", "--count", f"origin/{branch}..HEAD", check=False) or "0"
         if not changed and ahead == "0":
             return
-        if changed:
+        if changed or ahead != "0":
             reason = public_gate()
             if reason:
                 say(f"{reason}. Changes kept locally.", ok=False)
                 return
+        if changed:
             files = [line[3:] for line in changed.splitlines()]
             stamp = dt.datetime.now(IST).strftime("%d %b %Y %H:%M IST")
             git("add", "-A")
             summary = ", ".join(files[:5]) + (f" and {len(files) - 5} more" if len(files) > 5 else "")
             git("commit", "-q", "-m", f"Auto sync {stamp}: {summary}")
-        pull = subprocess.run(["git", "pull", "-q", "--rebase", "origin", branch], cwd=ROOT, capture_output=True, text=True)
-        if pull.returncode:
-            subprocess.run(["git", "rebase", "--abort"], cwd=ROOT, capture_output=True)
-            say("pull from GitHub hit a conflict; commit kept locally, resolve and run sync again", ok=False)
-            return
+        behind = git("rev-list", "--count", f"HEAD..origin/{branch}", check=False) or "0"
+        if behind != "0":
+            pull = subprocess.run(["git", "pull", "-q", "--rebase", "--autostash", "origin", branch], cwd=ROOT, capture_output=True, text=True, timeout=120)
+            if pull.returncode:
+                subprocess.run(["git", "rebase", "--abort"], cwd=ROOT, capture_output=True)
+                why = (pull.stderr or pull.stdout).strip()[:300]
+                say(f"pull from GitHub failed, commit kept locally: {why}", ok=False)
+                return
         git("push", "-q", "origin", branch)
         say(f"{len(changed.splitlines()) if changed else 0} changed files pushed to GitHub")
     except Exception as e:  # report, never crash the session
